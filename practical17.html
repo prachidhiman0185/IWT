@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Transform and Animation</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            margin: 40px auto;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            transition: background-color 0.5s, transform 0.5s;
+        }
+
+        button:hover {
+            background-color: green;
+            transform: rotate(5deg);
+        }
+
+        img {
+            width: 150px;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: rotate(10deg);
+        }
+
+        .animated-box {
+            width: 100px;
+            height: 100px;
+            background-color: orange;
+            margin: 30px auto;
+            animation: move 3s infinite alternate;
+        }
+
+        @keyframes move {
+            from {
+                transform: translateX(-50px);
+            }
+
+            to {
+                transform: translateX(50px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Transforms and Animations</h1>
+
+    <div class="card">
+        <h2>Welcome!</h2>
+        <p>Hover over this card to see the zoom effect.</p>
+
+        <img src="image copy 3.png"
+             alt="Laptop on a desk">
+
+        <br><br>
+
+        <button>Click Here</button>
+    </div>
+
+    <h2>CSS Keyframe Animation</h2>
+
+    <div class="animated-box"></div>
+
+</body>
+</html>

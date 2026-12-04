@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive News Portal</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: lightgray;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+        }
+
+        nav {
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 2%;
+        }
+
+        .news {
+            background-color: white;
+            padding: 20px;
+            width: 50%;
+            border-radius: 10px;
+        }
+
+        .news img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Tablet Screen */
+        @media screen and (max-width: 768px) {
+            .container {
+                flex-wrap: wrap;
+            }
+
+            .news {
+                width: 100%;
+            }
+        }
+
+        /* Mobile Screen */
+        @media screen and (max-width: 480px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            header h1 {
+                font-size: 6vw;
+            }
+
+            .container {
+                flex-direction: column;
+            }
+
+            .news {
+                width: 100%;
+                box-sizing: border-box;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC News Portal</h1>
+        <p>Your Daily News Website</p>
+    </header>
+
+
+    <div class="container">
+
+        <div class="news">
+            <h2>Latest Technology News</h2>
+
+            <img src="image copy.png"
+                 alt="Computer technology">
+
+            <p>Technology is changing the world
+               with new inventions and discoveries.</p>
+        </div>
+
+        <div class="news">
+            <h2>Latest Education News</h2>
+
+            <img src="image copy 2.png"
+                 alt="Students studying">
+
+            <p>Education helps students develop
+               knowledge and important skills.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

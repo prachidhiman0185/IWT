@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors</title>
+
+    <style>
+
+        /* Element Selector */
+        h1 {
+            color: blue;
+        }
+
+        /* Class Selector */
+        .info {
+            color: green;
+            font-size: 18px;
+        }
+
+        /* ID Selector */
+        #student {
+            background-color: lightyellow;
+            padding: 10px;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            border: 2px solid blue;
+        }
+
+        /* Combined Selector */
+        h2, p {
+            font-family: Arial;
+        }
+
+        /* Specificity Example */
+        p {
+            color: red;
+        }
+
+        .info {
+            color: green;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Profile</h1>
+
+    <div id="student">
+
+        <h2>Personal Information</h2>
+
+        <p class="info">Name: Rahul Sharma</p>
+
+        <p>Course: BCA</p>
+
+        <label>Enter Your Name:</label>
+        <input type="text" placeholder="Your name">
+
+    </div>
+
+</body>
+</html>

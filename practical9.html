@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+</head>
+<body>
+
+    <header>
+        <h1>ABC College Student Portal</h1>
+        <p>Welcome to the Student Dashboard</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#profile">Profile</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <main>
+
+        <section id="home">
+            <h2>Dashboard</h2>
+            <p>Welcome! Manage your academic information here.</p>
+            <button onclick="alert('Welcome to the Student Portal!')">
+                Click Here
+            </button>
+        </section>
+
+        <section id="profile">
+            <h2>Student Profile</h2>
+            <p>Name: Rahul Sharma</p>
+            <p>Course: BCA</p>
+            <p>Semester: 1st</p>
+        </section>
+
+        <section id="courses">
+            <h2>Available Courses</h2>
+            <ul>
+                <li>C Programming</li>
+                <li>Web Technology</li>
+                <li>Mathematics</li>
+                <li>Computer Fundamentals</li>
+            </ul>
+        </section>
+
+        <section id="feedback">
+            <h2>Feedback Form</h2>
+
+            <form onsubmit="showMessage(event)">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" required>
+                <br><br>
+
+                <label for="message">Your Feedback:</label>
+                <textarea id="message" required></textarea>
+                <br><br>
+
+                <button type="submit">Submit Feedback</button>
+            </form>
+
+            <p id="result"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 ABC College Student Portal</p>
+    </footer>
+
+    <script>
+        function showMessage(event) {
+            event.preventDefault();
+            document.getElementById("result").innerHTML =
+                "Thank you! Your feedback has been submitted.";
+        }
+    </script>
+
+</body>
+</html>
